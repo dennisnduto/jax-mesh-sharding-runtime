@@ -6,7 +6,8 @@ import json
 
 import jax
 import jax.numpy as jnp
-from jax.sharding import NamedSharding, PartitionSpec as P
+from jax.sharding import NamedSharding
+from jax.sharding import PartitionSpec as P
 
 from .arrays import put_batch, replicate_tree, shard_report
 from .mesh import create_data_mesh
